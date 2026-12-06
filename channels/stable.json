@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "goodtrace-plus",
+  "edition": "full",
+  "channel": "stable",
+  "paused": false,
+  "releases": {},
+  "notes": {}
+}
