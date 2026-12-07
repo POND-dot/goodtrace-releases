@@ -6,31 +6,31 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.99.3",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.3/GOODTRACE-plus-mac-arm64-0.99.3.zip",
-      "bytes": 75900568,
-      "sha256": "1be53e49dfea7c14c16182a1811bad5a090a66c197b93ca86e246a73b9687cad",
+      "version": "0.99.11",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.11/GOODTRACE-plus-mac-arm64-0.99.11.zip",
+      "bytes": 94195810,
+      "sha256": "bdf784694c44a6a85f4a63327695e31545b2812bf734082c1685e8f251bc29be",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-11-11T16:11:24.889Z",
-      "signature": "+p6YaCYCSU7z6YYLwfCkgNL6+s+iNIaJkHKewd60tdrNXcYAgxnUklfG+Ud26J2y7PeztpuAqvVnVtdKtIP+Dg=="
+      "publishedAt": "2026-12-07T16:55:45.007Z",
+      "signature": "7wfOPmVInJameJH3ZeiDzttei2hWImdt4Ye1462LfUsnVLBXJ5raeKR4f+s1IQIfv5adj5nsZnYkSDlQfBtvAA=="
     },
     "win-x64": {
-      "version": "0.99.3",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.3/GOODTRACE-plus-win-x64-0.99.3.zip",
-      "bytes": 92966165,
-      "sha256": "2e34e7cc81893e4d77f2d5f65878a9e1132908d8ba857b46b43457a5779d8bcf",
+      "version": "0.99.11",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.11/GOODTRACE-plus-win-x64-0.99.11.zip",
+      "bytes": 111268316,
+      "sha256": "91bb9f99994682f897b1b0df265ca60c09d346316d24aa14e1bef3ceb3577ed3",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-11-11T16:11:24.889Z",
-      "signature": "yL+/fTFNmBFLIrIlNQkvOFq/ij/jrtCB4XdGX8JUPGUqdw949WO3mfp2Km0UBVG7vDMgxv1b+MJEQeaT8SDCBA=="
+      "publishedAt": "2026-12-07T16:55:45.007Z",
+      "signature": "JDOR2w71VVfCakOSB9/geBtEXnyEBcfGQ+BrYyQVVnhgScfd4d6B1LN3boPuUYrH1pmH7vGZSa3jN8XF6pTpAw=="
     }
   },
   "notes": {
-    "0.99.3": [
-      "ทดสอบระบบอัปเดต QA (ไม่ใช่รุ่นสำหรับลูกค้า)"
+    "0.99.11": [
+      "QA 0.99.11: ทดสอบอัปเดตแบบไม่ต้องปิด Premiere"
     ]
   }
 }
