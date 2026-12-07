@@ -6,31 +6,31 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.18.21",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.21/GOODTRACE-plus-mac-arm64-0.18.21.zip",
-      "bytes": 94191998,
-      "sha256": "28d8a43ab33f658acc097c62a546e795535687fdff3eb662c820d0bc96065f58",
+      "version": "0.18.22",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.22/GOODTRACE-plus-mac-arm64-0.18.22.zip",
+      "bytes": 94192021,
+      "sha256": "7c651e161d5b63636bdaceb8ab45b802a4b177e8d588817b9a5d07b844634a94",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T08:07:53.418Z",
-      "signature": "W+dWOt3euBna2qGb1778CK+TF09yvkkfXbDqCyiN4c8IDn0O78FKiBQ3bQ3OVqP+i1Ti/YiDHR9UjDxnhd6jCw=="
+      "publishedAt": "2026-12-07T08:12:06.245Z",
+      "signature": "Okpx4rNAGehM4SZeMjc2s/ATA/Xk7M2iYRYeOGmroq+l52JZx4r9Yz/R6zD6K36P6pnSB7sfCfQFjWMRcxpaBQ=="
     },
     "win-x64": {
-      "version": "0.18.21",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.21/GOODTRACE-plus-win-x64-0.18.21.zip",
-      "bytes": 111264504,
-      "sha256": "ed0c2b0676ff5f195b040dc3f1c70e58751e3a5f45d795797a2169d88084d0bc",
+      "version": "0.18.22",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.22/GOODTRACE-plus-win-x64-0.18.22.zip",
+      "bytes": 111264527,
+      "sha256": "a273bc2f7281ed2d088a0303db0146cf4bc73386557fb64d9d88dbff67a540bd",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T08:07:53.418Z",
-      "signature": "wPUP6Xh5awwQgns1CDJWDSHvOc0M72DghvDhzl/4HcKNpVlpPkIhVtwBsBtQbHoH3S2ScV/Y7pxb3z48CaspBw=="
+      "publishedAt": "2026-12-07T08:12:06.245Z",
+      "signature": "DqdTc2SsA3xzFOuzK6PkyRFJsPwl57jMYyMnLUdWCc5aG5PH1x7b3wusCyh8VEcEG4RUl8uSXMLiOlz0VDcDBg=="
     }
   },
   "notes": {
-    "0.18.21": [
-      "Dock ขนาดเล็กแสดง TRACKING! แบบ Super Squad พร้อม P Position, S Scale และ R Rotation ในแถวเดียว"
+    "0.18.22": [
+      "เพิ่ม PSP สำหรับ Perspective ใน dock ขนาดเล็ก แถวเดียวกับ TRACKING!, P, S และ R"
     ]
   }
 }
