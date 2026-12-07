@@ -6,32 +6,32 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.18.19",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.19/GOODTRACE-plus-mac-arm64-0.18.19.zip",
-      "bytes": 94191456,
-      "sha256": "6f2275cfdd0209dfcce7c4de1e1ede4e6a619175d45eb54007e1d5a4e13a416e",
+      "version": "0.18.20",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.20/GOODTRACE-plus-mac-arm64-0.18.20.zip",
+      "bytes": 94191664,
+      "sha256": "e67ad34fd15572aea4faca2c6f38a9d2294e697c4b6351d3265f7f873aec9bad",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T07:45:07.069Z",
-      "signature": "dQbrOretrXWOWrZggOuVO3OgLL6K3tLskzXkz1VdcCryrviFJP7Q56pynQgExI/m5hUEzBkoIH3V5eHiAyFwDA=="
+      "publishedAt": "2026-12-07T08:03:30.487Z",
+      "signature": "z3w3XRqcvHWWJCK7CJ/7sbzqF1hey43mO2E7amOfsJ47iinAIVAL5cBEIJqSPoIB7H6ajRG6QX+LlIIyztmxDA=="
     },
     "win-x64": {
-      "version": "0.18.19",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.19/GOODTRACE-plus-win-x64-0.18.19.zip",
-      "bytes": 111263962,
-      "sha256": "caa2ef7efbc8b42d27c34f77a159f9e18ce7c564cd56322f9c4d67e5b6954ea4",
+      "version": "0.18.20",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.20/GOODTRACE-plus-win-x64-0.18.20.zip",
+      "bytes": 111264170,
+      "sha256": "1f5e1f00cd977bd7c77fd427544ac3e50e28e364be1a6f33bf778bf8c0af6540",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T07:45:07.069Z",
-      "signature": "6st8r3eyaWSV5fKiUAvXi1UtXnNVELOX4OISN1QKS2+uHUA/jQ8ppvo9re8qnJsBldggUFYZl++S2AygOiFtAQ=="
+      "publishedAt": "2026-12-07T08:03:30.487Z",
+      "signature": "4Kf3dfT6Ol6vABxcomZ/kGvPIz0Gi76Khc99q02QxxcCfrmPpmm6uKn+/R8xI8uu3shwoOQGk/M3SMSU0bm1Bw=="
     }
   },
   "notes": {
-    "0.18.19": [
-      "ปรับเครื่องมือและปุ่ม TRACKING! ตามขนาดแผง แก้ปุ่มโดนตัดขอบเมื่อย้าย dock",
-      "ตั้งแต่รุ่นนี้ การแจ้งเตือนครั้งถัดไปแสดงได้ทุกขนาด ปิดเพื่อใช้รุ่นเดิมต่อ และเตือนอีกครั้งเมื่อเปิด Premiere"
+    "0.18.20": [
+      "แผงแคบและเตี้ยแสดง TRACKING! เต็มแถว แทนการย่อทุกปุ่มพร้อมกัน",
+      "รวมการแก้ขอบปุ่มเมื่อย้าย dock และแจ้งเตือนอัปเดตที่ปิดได้สำหรับการเปิด Premiere แต่ละครั้ง"
     ]
   }
 }
