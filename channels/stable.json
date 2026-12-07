@@ -4,6 +4,34 @@
   "edition": "full",
   "channel": "stable",
   "paused": false,
-  "releases": {},
-  "notes": {}
+  "releases": {
+    "mac-arm64": {
+      "version": "0.18.19",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.19/GOODTRACE-plus-mac-arm64-0.18.19.zip",
+      "bytes": 94191456,
+      "sha256": "6f2275cfdd0209dfcce7c4de1e1ede4e6a619175d45eb54007e1d5a4e13a416e",
+      "keyId": "gt-upd-2026-11",
+      "minMacos": "12.0",
+      "minPremiere": 24,
+      "publishedAt": "2026-12-07T07:45:07.069Z",
+      "signature": "dQbrOretrXWOWrZggOuVO3OgLL6K3tLskzXkz1VdcCryrviFJP7Q56pynQgExI/m5hUEzBkoIH3V5eHiAyFwDA=="
+    },
+    "win-x64": {
+      "version": "0.18.19",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.19/GOODTRACE-plus-win-x64-0.18.19.zip",
+      "bytes": 111263962,
+      "sha256": "caa2ef7efbc8b42d27c34f77a159f9e18ce7c564cd56322f9c4d67e5b6954ea4",
+      "keyId": "gt-upd-2026-11",
+      "minWindowsBuild": 19041,
+      "minPremiere": 24,
+      "publishedAt": "2026-12-07T07:45:07.069Z",
+      "signature": "6st8r3eyaWSV5fKiUAvXi1UtXnNVELOX4OISN1QKS2+uHUA/jQ8ppvo9re8qnJsBldggUFYZl++S2AygOiFtAQ=="
+    }
+  },
+  "notes": {
+    "0.18.19": [
+      "ปรับเครื่องมือและปุ่ม TRACKING! ตามขนาดแผง แก้ปุ่มโดนตัดขอบเมื่อย้าย dock",
+      "ตั้งแต่รุ่นนี้ การแจ้งเตือนครั้งถัดไปแสดงได้ทุกขนาด ปิดเพื่อใช้รุ่นเดิมต่อ และเตือนอีกครั้งเมื่อเปิด Premiere"
+    ]
+  }
 }
