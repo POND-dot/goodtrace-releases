@@ -6,31 +6,31 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.99.15",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.15/GOODTRACE-plus-mac-arm64-0.99.15.zip",
-      "bytes": 94198474,
-      "sha256": "a5aa1cf6168359547671cceeeea7e7defe02017a21f31db57494b81270830675",
+      "version": "0.99.16",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.16/GOODTRACE-plus-mac-arm64-0.99.16.zip",
+      "bytes": 94198472,
+      "sha256": "e3ad23c46e34dfcd0a6f8af6f0ce4593569a60f778744cafa69eb3b1f5d83e5c",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T17:41:29.651Z",
-      "signature": "hRUH+kLsgJVG0spdpO9rvUsySL+A5PsBnoJS7wOrFpNbHosgkTS5b7SSL8KMeKTRmD7vbibo0eZLaXGpyT9yBA=="
+      "publishedAt": "2026-12-07T17:49:36.721Z",
+      "signature": "gnwgYlvNeCLjbZR2mg5+iKmSeJC0+jji262maq/Q5ub/nqlgtypQ351ExAeg1nqApJYRIRSu30IRZiRFSIiBCw=="
     },
     "win-x64": {
-      "version": "0.99.15",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.15/GOODTRACE-plus-win-x64-0.99.15.zip",
-      "bytes": 111270981,
-      "sha256": "7f02613785ba1afce8bd3b63e186e6e87dbd29e003ce20bd07341a654d6619c3",
+      "version": "0.99.16",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.16/GOODTRACE-plus-win-x64-0.99.16.zip",
+      "bytes": 111270979,
+      "sha256": "cc1bba81e25835a8cd1062397c191b204248669aa3d1cbd4e2f087a77ee03330",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T17:41:29.651Z",
-      "signature": "UGSMFcGAeDFyyAP7fuK0/vAZ3lUNzPW2m3SEp2HTPduwJ7IfabNd1W4JIh6goLwmr5QBOaVrXLKcrNrWtAOfBw=="
+      "publishedAt": "2026-12-07T17:49:36.721Z",
+      "signature": "o4U1m62Z4zM5FMJycgCK0SetV/ZJMfikHxNfkx325Hp810+4PYS2k7gYmJ+q1YUdg+KLMIkzBk8hQvsSQzUmDQ=="
     }
   },
   "notes": {
-    "0.99.15": [
-      "QA 0.99.15: ทดสอบปิด-เปิดแผงอัตโนมัติ (R7)"
+    "0.99.16": [
+      "QA 0.99.16: ทดสอบปิด-เปิดแผงอัตโนมัติ (R7)"
     ]
   }
 }
