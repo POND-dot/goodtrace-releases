@@ -6,31 +6,32 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.18.22",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.22/GOODTRACE-plus-mac-arm64-0.18.22.zip",
-      "bytes": 94192021,
-      "sha256": "7c651e161d5b63636bdaceb8ab45b802a4b177e8d588817b9a5d07b844634a94",
+      "version": "1.0.0",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.0/GOODTRACE-plus-mac-arm64-1.0.0.zip",
+      "bytes": 94203463,
+      "sha256": "53df827cf8e1fc4f311f8aa5204fe8c55164c4698b870c1ce557a139e2a335bd",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T08:12:06.245Z",
-      "signature": "Okpx4rNAGehM4SZeMjc2s/ATA/Xk7M2iYRYeOGmroq+l52JZx4r9Yz/R6zD6K36P6pnSB7sfCfQFjWMRcxpaBQ=="
+      "publishedAt": "2026-12-07T21:17:35.164Z",
+      "signature": "zTKfq7JoLQMlVCWu3OIEo4uOdy5pjYY4LE8Us2IR94dzPKMMh7p5JvRoD+B/oBGiuomS2TIzpGpv0xBRlUFIAg=="
     },
     "win-x64": {
-      "version": "0.18.22",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v0.18.22/GOODTRACE-plus-win-x64-0.18.22.zip",
-      "bytes": 111264527,
-      "sha256": "a273bc2f7281ed2d088a0303db0146cf4bc73386557fb64d9d88dbff67a540bd",
+      "version": "1.0.0",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.0/GOODTRACE-plus-win-x64-1.0.0.zip",
+      "bytes": 111276031,
+      "sha256": "167cb248b0a0884c9db6498151c8ac5233533ad78951121e4321d3d39fc60161",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T08:12:06.245Z",
-      "signature": "DqdTc2SsA3xzFOuzK6PkyRFJsPwl57jMYyMnLUdWCc5aG5PH1x7b3wusCyh8VEcEG4RUl8uSXMLiOlz0VDcDBg=="
+      "publishedAt": "2026-12-07T21:17:35.164Z",
+      "signature": "LrZi3tMID93uNIkzudqeKhzK1GVvMeJ4k0OyDEaFWBrEJ0aMRrXeCtbGkFj18CHKfKqM2sD4jwXSHOE6JycJDA=="
     }
   },
   "notes": {
-    "0.18.22": [
-      "เพิ่ม PSP สำหรับ Perspective ใน dock ขนาดเล็ก แถวเดียวกับ TRACKING!, P, S และ R"
+    "1.0.0": [
+      "Goodtrack Full 1.0.0 รองรับการอัปเดตครั้งถัดไปโดยเปิด Premiere ไว้ได้",
+      "แสดงความคืบหน้าการติดตั้งในพาเนล และเพิ่มกรอบ Mask ใน Preview"
     ]
   }
 }
