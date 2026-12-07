@@ -6,31 +6,31 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.99.11",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.11/GOODTRACE-plus-mac-arm64-0.99.11.zip",
-      "bytes": 94195810,
-      "sha256": "bdf784694c44a6a85f4a63327695e31545b2812bf734082c1685e8f251bc29be",
+      "version": "0.99.13",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.13/GOODTRACE-plus-mac-arm64-0.99.13.zip",
+      "bytes": 94197136,
+      "sha256": "13f5f2804533238bae04288bf62bb25606e91724f8229e573425bf573889eb23",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T16:55:45.007Z",
-      "signature": "7wfOPmVInJameJH3ZeiDzttei2hWImdt4Ye1462LfUsnVLBXJ5raeKR4f+s1IQIfv5adj5nsZnYkSDlQfBtvAA=="
+      "publishedAt": "2026-12-07T17:18:51.961Z",
+      "signature": "4BrhtWbvXq+W6FRA1txIMAncnhp5ZzMh9KJQS6vqoeF8IriEaE2jBbB9wD+5Ti/VreBGELc/yt4ux/Gw4dfwAQ=="
     },
     "win-x64": {
-      "version": "0.99.11",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.11/GOODTRACE-plus-win-x64-0.99.11.zip",
-      "bytes": 111268316,
-      "sha256": "91bb9f99994682f897b1b0df265ca60c09d346316d24aa14e1bef3ceb3577ed3",
+      "version": "0.99.13",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.13/GOODTRACE-plus-win-x64-0.99.13.zip",
+      "bytes": 111269642,
+      "sha256": "bba399462d9d9cf495d9be51fa95b4c76a37367a58fcd074b224b0f5745e7845",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T16:55:45.007Z",
-      "signature": "JDOR2w71VVfCakOSB9/geBtEXnyEBcfGQ+BrYyQVVnhgScfd4d6B1LN3boPuUYrH1pmH7vGZSa3jN8XF6pTpAw=="
+      "publishedAt": "2026-12-07T17:18:51.961Z",
+      "signature": "mrh0loq7HrzU2dpP+lH1/ECDVavthpKhx+3xm+kHUIO6M7xgndqx2BnNOqLalSTssBN0QtH9S854jvymMe9OBw=="
     }
   },
   "notes": {
-    "0.99.11": [
-      "QA 0.99.11: ทดสอบอัปเดตแบบไม่ต้องปิด Premiere"
+    "0.99.13": [
+      "QA 0.99.13: ทดสอบอัปเดตแบบไม่ต้องปิด Premiere (R6)"
     ]
   }
 }
