@@ -6,32 +6,34 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.0.0",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.0/GOODTRACE-plus-mac-arm64-1.0.0.zip",
-      "bytes": 94203463,
-      "sha256": "53df827cf8e1fc4f311f8aa5204fe8c55164c4698b870c1ce557a139e2a335bd",
+      "version": "1.0.1",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.1/GOODTRACE-plus-mac-arm64-1.0.1.zip",
+      "bytes": 128823425,
+      "sha256": "17b311c890bf89ef052fb435032801ab9742f6662f32bfe359f6273101e569f8",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T21:17:35.164Z",
-      "signature": "zTKfq7JoLQMlVCWu3OIEo4uOdy5pjYY4LE8Us2IR94dzPKMMh7p5JvRoD+B/oBGiuomS2TIzpGpv0xBRlUFIAg=="
+      "publishedAt": "2026-12-08T10:25:45.446Z",
+      "signature": "xqDN3AsqQJh/uviSG7GuLmum12ZzJl0QoapKNRnwVBgIv2gmmqWcSeNrnllb/9xRcLX582VeB+WNK5H0ecGRDA=="
     },
     "win-x64": {
-      "version": "1.0.0",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.0/GOODTRACE-plus-win-x64-1.0.0.zip",
-      "bytes": 111276031,
-      "sha256": "167cb248b0a0884c9db6498151c8ac5233533ad78951121e4321d3d39fc60161",
+      "version": "1.0.1",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.1/GOODTRACE-plus-win-x64-1.0.1.zip",
+      "bytes": 144869683,
+      "sha256": "308f038e6a3ca569df90718f55d3ce75d18194fb4b0f810e963219f1c8b722b8",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-07T21:17:35.164Z",
-      "signature": "LrZi3tMID93uNIkzudqeKhzK1GVvMeJ4k0OyDEaFWBrEJ0aMRrXeCtbGkFj18CHKfKqM2sD4jwXSHOE6JycJDA=="
+      "publishedAt": "2026-12-08T10:25:45.446Z",
+      "signature": "nG7hUEUbID/NuK+V0u7uTd7JGrDrycyEvCjaRB6Iu+PcHQG+zSV/nAZXz9EJuHbWEy7VFox8nhU/3/u/43TOCQ=="
     }
   },
   "notes": {
-    "1.0.0": [
-      "Goodtrack Full 1.0.0 รองรับการอัปเดตครั้งถัดไปโดยเปิด Premiere ไว้ได้",
-      "แสดงความคืบหน้าการติดตั้งในพาเนล และเพิ่มกรอบ Mask ใน Preview"
+    "1.0.1": [
+      "ชื่อ GOODTRACK ใหม่ ตัว O แรกบอกสถานะ: เขียว = พร้อม, แดง = Engine ไม่ตอบ",
+      "Preview แบบ Depth Scan วิเคราะห์ความลึกของคลิปด้วย AI",
+      "ต้องเลือก Position / Rotation / Scale อย่างน้อย 1 อย่าง (ยกเว้น Perspective)",
+      "แก้หน้ากรอกคีย์เด้งขึ้นเองตอนเปิดพาเนล และจัดปุ่ม TRACK! ให้ตรงแนว"
     ]
   }
 }
