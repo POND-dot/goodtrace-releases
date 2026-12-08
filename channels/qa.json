@@ -6,30 +6,30 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.99.23",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.23/GOODTRACE-plus-mac-arm64-0.99.23.zip",
-      "bytes": 128827760,
-      "sha256": "d5eb091887f55cac83c4fbe39519c51cf565dea14402812e3901d9582fc4b7cf",
+      "version": "0.99.24",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.24/GOODTRACE-plus-mac-arm64-0.99.24.zip",
+      "bytes": 128827761,
+      "sha256": "2cfb9ebef8d6ebb638f79721590247fd2373ae71dba92df76b54244ac4c11cd0",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T17:17:50.638Z",
-      "signature": "LWxpKcA5kONBdAolermCMFxI+pLnjJk4LWMwgIpkTVtNG5MWqqylITtvZSjEPiSwKB2YQv9/Ns+vOjwtY8djDA=="
+      "publishedAt": "2026-12-08T17:18:16.622Z",
+      "signature": "zfNaymIc3c/113XhMcbG+JEdTnBhamzb97K7qUsckJWGD+S5Wok6tpVDAKga0pUokEB5JJwlxfHCHN0CzJekBw=="
     },
     "win-x64": {
-      "version": "0.99.23",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.23/GOODTRACE-plus-win-x64-0.99.23.zip",
+      "version": "0.99.24",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.24/GOODTRACE-plus-win-x64-0.99.24.zip",
       "bytes": 144874016,
-      "sha256": "1c93e0a63521c0a65abbdd26b85cc0630b4e80c81a70c56b572d18cecdb88318",
+      "sha256": "7adaf989ae93e8111ccbbdb6051319f1ddee3e3237db86447e111b9211451390",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T17:17:50.638Z",
-      "signature": "9IDiy4zGnZuJxd/aZ8cZEXRSJY8T5Gv0+oeEVP5hGLVIPeVtz4SpHVuBJfvNuMMRx5PFlutCkzkxKBAfp0oFAA=="
+      "publishedAt": "2026-12-08T17:18:16.622Z",
+      "signature": "qkG+q2dpUVlSSjNsDJwJ4NDTIzBDWb3Y74VS3YlbzOW+GehUtlo9b/NswudF+OxtwdQ8zShjbWUqnTgMv4GVCw=="
     }
   },
   "notes": {
-    "0.99.23": [
+    "0.99.24": [
       "หน้าโหลดอัปเดตแบบใหม่",
       "ปุ่มตรวจอัปเดตรอผลจริงก่อนบอกผล"
     ]
