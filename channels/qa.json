@@ -6,32 +6,32 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "0.99.22",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.22/GOODTRACE-plus-mac-arm64-0.99.22.zip",
-      "bytes": 128826667,
-      "sha256": "cac3ceb362a5d93ea980b156173d3e266b0f67ed656e8edf79dedfe08a2553b6",
+      "version": "0.99.23",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.23/GOODTRACE-plus-mac-arm64-0.99.23.zip",
+      "bytes": 128827760,
+      "sha256": "d5eb091887f55cac83c4fbe39519c51cf565dea14402812e3901d9582fc4b7cf",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T16:54:53.935Z",
-      "signature": "ibePEcmEh2+xeAaLD7glu/a6mE3eqvs0AAUPz3rcgg3UrDHjBE3MDwQFFn5D32sO1ojP6ObFPHdX3KWmtsmHCg=="
+      "publishedAt": "2026-12-08T17:17:50.638Z",
+      "signature": "LWxpKcA5kONBdAolermCMFxI+pLnjJk4LWMwgIpkTVtNG5MWqqylITtvZSjEPiSwKB2YQv9/Ns+vOjwtY8djDA=="
     },
     "win-x64": {
-      "version": "0.99.22",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.22/GOODTRACE-plus-win-x64-0.99.22.zip",
-      "bytes": 144872924,
-      "sha256": "e70ea35b5549454214721140a2794c3a6ccbec338a3d5e23d4502335b8aaddf1",
+      "version": "0.99.23",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/qa-v0.99.23/GOODTRACE-plus-win-x64-0.99.23.zip",
+      "bytes": 144874016,
+      "sha256": "1c93e0a63521c0a65abbdd26b85cc0630b4e80c81a70c56b572d18cecdb88318",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T16:54:53.935Z",
-      "signature": "dro6Rjvg6UAT58elHgLCl8af5l6U+bO8gUoT3ENkHc0gT5Ov+kQaRI6kDSqvi7KKomwQijt2n5+I7zNBxkw1CQ=="
+      "publishedAt": "2026-12-08T17:17:50.638Z",
+      "signature": "9IDiy4zGnZuJxd/aZ8cZEXRSJY8T5Gv0+oeEVP5hGLVIPeVtz4SpHVuBJfvNuMMRx5PFlutCkzkxKBAfp0oFAA=="
     }
   },
   "notes": {
-    "0.99.22": [
-      "ปุ่มอัปเดตบอกสถานะ เหตุผล และสิ่งที่ต้องทำ",
-      "Windows: หลังอัปเดตพาเนลโหลดใหม่ใน dock เดิม"
+    "0.99.23": [
+      "หน้าโหลดอัปเดตแบบใหม่",
+      "ปุ่มตรวจอัปเดตรอผลจริงก่อนบอกผล"
     ]
   }
 }
