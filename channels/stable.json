@@ -6,34 +6,33 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.0.1",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.1/GOODTRACE-plus-mac-arm64-1.0.1.zip",
-      "bytes": 128823425,
-      "sha256": "17b311c890bf89ef052fb435032801ab9742f6662f32bfe359f6273101e569f8",
+      "version": "1.0.2",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.2/GOODTRACE-plus-mac-arm64-1.0.2.zip",
+      "bytes": 128827738,
+      "sha256": "bf1a899a747133cff4502db789634d2985513983d68fb370d30747a384139811",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T10:25:45.446Z",
-      "signature": "xqDN3AsqQJh/uviSG7GuLmum12ZzJl0QoapKNRnwVBgIv2gmmqWcSeNrnllb/9xRcLX582VeB+WNK5H0ecGRDA=="
+      "publishedAt": "2026-12-08T17:39:40.695Z",
+      "signature": "5wRrz2fgZV2GdMCc+nfCP8TF0hSP331BYryhLnimb1ZpcMZ+Y4pkRwxDG0nsOhOnSbX/Kc9NHzrgNBcZEFWSAg=="
     },
     "win-x64": {
-      "version": "1.0.1",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.1/GOODTRACE-plus-win-x64-1.0.1.zip",
-      "bytes": 144869683,
-      "sha256": "308f038e6a3ca569df90718f55d3ce75d18194fb4b0f810e963219f1c8b722b8",
+      "version": "1.0.2",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.2/GOODTRACE-plus-win-x64-1.0.2.zip",
+      "bytes": 144873995,
+      "sha256": "d43c0bd6727aa04f30a1aa872ec3c40d864093ad056b0e45710c0b3ceb11e686",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T10:25:45.446Z",
-      "signature": "nG7hUEUbID/NuK+V0u7uTd7JGrDrycyEvCjaRB6Iu+PcHQG+zSV/nAZXz9EJuHbWEy7VFox8nhU/3/u/43TOCQ=="
+      "publishedAt": "2026-12-08T17:39:40.695Z",
+      "signature": "KaOSDAlM/0oroCmOooElD5P/LDhEj+YE2HTARW/Ui8OBA+cUxjFRVMp92byHI6RCbwRI0LU85JnlCAdgTALOAg=="
     }
   },
   "notes": {
-    "1.0.1": [
-      "ชื่อ GOODTRACK ใหม่ ตัว O แรกบอกสถานะ: เขียว = พร้อม, แดง = Engine ไม่ตอบ",
-      "Preview แบบ Depth Scan วิเคราะห์ความลึกของคลิปด้วย AI",
-      "ต้องเลือก Position / Rotation / Scale อย่างน้อย 1 อย่าง (ยกเว้น Perspective)",
-      "แก้หน้ากรอกคีย์เด้งขึ้นเองตอนเปิดพาเนล และจัดปุ่ม TRACK! ให้ตรงแนว"
+    "1.0.2": [
+      "ปุ่มอัปเดตบอกชัดว่าพร้อมไหม ถ้ายังไม่ได้จะบอกเหตุผลและสิ่งที่ต้องทำ",
+      "Windows: หลังอัปเดตพาเนลกลับมาที่ dock เดิม ไม่หายหรือลอย",
+      "หน้าโหลดอัปเดตแบบใหม่ เห็นขั้นตอนชัดขึ้น"
     ]
   }
 }
