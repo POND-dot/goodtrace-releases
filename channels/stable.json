@@ -6,33 +6,33 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.0.2",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.2/GOODTRACE-plus-mac-arm64-1.0.2.zip",
-      "bytes": 128827738,
-      "sha256": "bf1a899a747133cff4502db789634d2985513983d68fb370d30747a384139811",
+      "version": "1.0.3",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.3/GOODTRACE-plus-mac-arm64-1.0.3.zip",
+      "bytes": 128828715,
+      "sha256": "4dd88ac9af5bf840e49f05713571adf5cc0dca07193b1f15f2f1f720324ef901",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T17:39:40.695Z",
-      "signature": "5wRrz2fgZV2GdMCc+nfCP8TF0hSP331BYryhLnimb1ZpcMZ+Y4pkRwxDG0nsOhOnSbX/Kc9NHzrgNBcZEFWSAg=="
+      "publishedAt": "2026-12-10T11:07:13.643Z",
+      "signature": "3YmYDbV4Q7UWGt4bsSXKIkDiOqIGpHaiAf0vB5temznsroeS9qIgnpwm2VA5KeAzhS7tqwLr4lsGMdj/fN5cDA=="
     },
     "win-x64": {
-      "version": "1.0.2",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.2/GOODTRACE-plus-win-x64-1.0.2.zip",
-      "bytes": 144873995,
-      "sha256": "d43c0bd6727aa04f30a1aa872ec3c40d864093ad056b0e45710c0b3ceb11e686",
+      "version": "1.0.3",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.3/GOODTRACE-plus-win-x64-1.0.3.zip",
+      "bytes": 144874969,
+      "sha256": "b367914fa5e7f4cde795b246807738823ea6c594c7d2c99351a8c2a06a9d9702",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-08T17:39:40.695Z",
-      "signature": "KaOSDAlM/0oroCmOooElD5P/LDhEj+YE2HTARW/Ui8OBA+cUxjFRVMp92byHI6RCbwRI0LU85JnlCAdgTALOAg=="
+      "publishedAt": "2026-12-10T11:07:13.643Z",
+      "signature": "AllFhtOWCCwMNPs5W/tu4Amw0vkQI6mzlsRCWGIs9UGHNYybglMWlMKa6LSuCbIbcTuaSBoj8ESOEB5YB9xmDQ=="
     }
   },
   "notes": {
-    "1.0.2": [
-      "ปุ่มอัปเดตบอกชัดว่าพร้อมไหม ถ้ายังไม่ได้จะบอกเหตุผลและสิ่งที่ต้องทำ",
-      "Windows: หลังอัปเดตพาเนลกลับมาที่ dock เดิม ไม่หายหรือลอย",
-      "หน้าโหลดอัปเดตแบบใหม่ เห็นขั้นตอนชัดขึ้น"
+    "1.0.3": [
+      "ตรวจอัปเดตตอบสนองเร็วขึ้นแม้กดระหว่างตรวจเบื้องหลัง",
+      "เชื่อมต่อ Engine ซ้ำเมื่อสะดุดและเปิดกลับเมื่อ Engine หยุด",
+      "ปุ่มตัวเลือกตอบสนองเต็มปุ่ม ป้ายสถานะในพาเนลแคบอ่านง่ายขึ้น และปรับคำแนะนำ TRACK!"
     ]
   }
 }
