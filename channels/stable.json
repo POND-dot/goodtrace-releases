@@ -6,33 +6,31 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.0.3",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.3/GOODTRACE-plus-mac-arm64-1.0.3.zip",
-      "bytes": 128828715,
-      "sha256": "4dd88ac9af5bf840e49f05713571adf5cc0dca07193b1f15f2f1f720324ef901",
+      "version": "1.0.4",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.4/GOODTRACE-plus-mac-arm64-1.0.4.zip",
+      "bytes": 128828821,
+      "sha256": "0e3f6120b0b1dd4e062c904c990deb8ca44b3b985428a0f5bc60b0a9506c3523",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-10T11:07:13.643Z",
-      "signature": "3YmYDbV4Q7UWGt4bsSXKIkDiOqIGpHaiAf0vB5temznsroeS9qIgnpwm2VA5KeAzhS7tqwLr4lsGMdj/fN5cDA=="
+      "publishedAt": "2026-12-10T11:52:31.412Z",
+      "signature": "L8jb3sLVNRif5rU4r8JRYZno+p4bo5WiU/lYVPv6061TKHpqVjvHSOBb5l9cTOsI4UK9cBx+32AYK+L/WQ8MBQ=="
     },
     "win-x64": {
-      "version": "1.0.3",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.3/GOODTRACE-plus-win-x64-1.0.3.zip",
-      "bytes": 144874969,
-      "sha256": "b367914fa5e7f4cde795b246807738823ea6c594c7d2c99351a8c2a06a9d9702",
+      "version": "1.0.4",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.4/GOODTRACE-plus-win-x64-1.0.4.zip",
+      "bytes": 144875078,
+      "sha256": "fad15a1e1689276df86ec17214c4ce01e851ea0f950c06a931dc6e065eeefb8c",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-10T11:07:13.643Z",
-      "signature": "AllFhtOWCCwMNPs5W/tu4Amw0vkQI6mzlsRCWGIs9UGHNYybglMWlMKa6LSuCbIbcTuaSBoj8ESOEB5YB9xmDQ=="
+      "publishedAt": "2026-12-10T11:52:31.412Z",
+      "signature": "0FngZ4DaiBPezBYQAzh4hDwCFzQsQYM5xVwuFkG5rxkJRvaTwBxQCwitqeBXs90LkuM5wHxkWvZguir3FS8LCA=="
     }
   },
   "notes": {
-    "1.0.3": [
-      "ตรวจอัปเดตตอบสนองเร็วขึ้นแม้กดระหว่างตรวจเบื้องหลัง",
-      "เชื่อมต่อ Engine ซ้ำเมื่อสะดุดและเปิดกลับเมื่อ Engine หยุด",
-      "ปุ่มตัวเลือกตอบสนองเต็มปุ่ม ป้ายสถานะในพาเนลแคบอ่านง่ายขึ้น และปรับคำแนะนำ TRACK!"
+    "1.0.4": [
+      "เปิดให้ติดตั้งบน Premiere Pro 24 ขึ้นไป และใช้โหมดสำรองเมื่อ macOS ไม่รองรับ AI Depth"
     ]
   }
 }
