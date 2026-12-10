@@ -6,31 +6,32 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.0.4",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.4/GOODTRACE-plus-mac-arm64-1.0.4.zip",
-      "bytes": 128828821,
-      "sha256": "0e3f6120b0b1dd4e062c904c990deb8ca44b3b985428a0f5bc60b0a9506c3523",
+      "version": "1.1.0",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.1.0/GOODTRACE-plus-mac-arm64-1.1.0.zip",
+      "bytes": 128853548,
+      "sha256": "5c4a88e4bd964f862837cceb7782ae9fa038ccf76fce5419a150d1d62ae5023d",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-10T11:52:31.412Z",
-      "signature": "L8jb3sLVNRif5rU4r8JRYZno+p4bo5WiU/lYVPv6061TKHpqVjvHSOBb5l9cTOsI4UK9cBx+32AYK+L/WQ8MBQ=="
+      "publishedAt": "2026-12-10T13:25:16.514Z",
+      "signature": "JSk8BpV69G4kNQmKqguU/Mucoep5pTMhxbrdR7iZQVHSqz1FAtDtyvApCUObMNd3s0HBCmr/IgYzV1655Z+kDA=="
     },
     "win-x64": {
-      "version": "1.0.4",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.0.4/GOODTRACE-plus-win-x64-1.0.4.zip",
-      "bytes": 144875078,
-      "sha256": "fad15a1e1689276df86ec17214c4ce01e851ea0f950c06a931dc6e065eeefb8c",
+      "version": "1.1.0",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.1.0/GOODTRACE-plus-win-x64-1.1.0.zip",
+      "bytes": 145083570,
+      "sha256": "e2f83d6d7720c13508ad50579cda36c1bc735a3e2357441fe875040c5a4e396c",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-10T11:52:31.412Z",
-      "signature": "0FngZ4DaiBPezBYQAzh4hDwCFzQsQYM5xVwuFkG5rxkJRvaTwBxQCwitqeBXs90LkuM5wHxkWvZguir3FS8LCA=="
+      "publishedAt": "2026-12-10T13:25:16.514Z",
+      "signature": "p6YOCizKWoeS/9G7B6eQUU31fFImZrVbEzh3Fr/8rYlocdPnLiQmdNsETBoGV6aYTyTUIpC1IpJM76Gtv5veBw=="
     }
   },
   "notes": {
-    "1.0.4": [
-      "เปิดให้ติดตั้งบน Premiere Pro 24 ขึ้นไป และใช้โหมดสำรองเมื่อ macOS ไม่รองรับ AI Depth"
+    "1.1.0": [
+      "Scan พร้อมกรอบติดตามหน้าบน Mac Apple Silicon และ Windows x64: แสดงทีละคนหลังสแกนครึ่งรอบและใช้ผลเดิมเมื่อย้อนดู",
+      "Stabilize วางสำเนาบนแทร็กว่างใกล้ Source และซ่อนเส้น Mask ในพรีวิวคลิปที่เลือก"
     ]
   }
 }
