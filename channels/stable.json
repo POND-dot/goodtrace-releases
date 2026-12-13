@@ -6,32 +6,33 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.1.0",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.1.0/GOODTRACE-plus-mac-arm64-1.1.0.zip",
-      "bytes": 128853548,
-      "sha256": "5c4a88e4bd964f862837cceb7782ae9fa038ccf76fce5419a150d1d62ae5023d",
+      "version": "1.2.1",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.2.1/GOODTRACE-plus-mac-arm64-1.2.1.zip",
+      "bytes": 129522969,
+      "sha256": "f4832e38cb636857235554abd94ef8f4532a738acda34fec48e80054877629f4",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-10T13:25:16.514Z",
-      "signature": "JSk8BpV69G4kNQmKqguU/Mucoep5pTMhxbrdR7iZQVHSqz1FAtDtyvApCUObMNd3s0HBCmr/IgYzV1655Z+kDA=="
+      "publishedAt": "2026-12-13T07:38:27.559Z",
+      "signature": "HRHmJczKC6spuHITddEEM7z6EL71M3J5Q0XarMi42vMRGDgDKyXe/eV4PlW2zUCwAAm+rheRwQnY84NJTQh3Bg=="
     },
     "win-x64": {
-      "version": "1.1.0",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.1.0/GOODTRACE-plus-win-x64-1.1.0.zip",
-      "bytes": 145083570,
-      "sha256": "e2f83d6d7720c13508ad50579cda36c1bc735a3e2357441fe875040c5a4e396c",
+      "version": "1.2.1",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.2.1/GOODTRACE-plus-win-x64-1.2.1.zip",
+      "bytes": 146213237,
+      "sha256": "d89c1a2044008aa4ec667acce37e1bc0211065528a357d6faadfba84a0cacb5a",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-10T13:25:16.514Z",
-      "signature": "p6YOCizKWoeS/9G7B6eQUU31fFImZrVbEzh3Fr/8rYlocdPnLiQmdNsETBoGV6aYTyTUIpC1IpJM76Gtv5veBw=="
+      "publishedAt": "2026-12-13T07:38:27.559Z",
+      "signature": "1EEl0a25AanSDy24OVrU+AOw022HJqiqPaY5zssLyBQCAdb+Q1Veh0IunoWBR6GOhw2Mne/1+3Tv1/abu5XDAw=="
     }
   },
   "notes": {
-    "1.1.0": [
-      "Scan พร้อมกรอบติดตามหน้าบน Mac Apple Silicon และ Windows x64: แสดงทีละคนหลังสแกนครึ่งรอบและใช้ผลเดิมเมื่อย้อนดู",
-      "Stabilize วางสำเนาบนแทร็กว่างใกล้ Source และซ่อนเส้น Mask ในพรีวิวคลิปที่เลือก"
+    "1.2.1": [
+      "ปรับปรุงการอ่าน Mask จาก Premiere Pro และตรวจสอบคลิปเป้าหมายก่อนวางคีย์เฟรม",
+      "แก้กรณี Track ไม่ได้เพราะสถานะอัปเดตค้าง",
+      "รองรับการกู้คืนสิทธิ์ Full บนเครื่องเดิมด้วยลิงก์จากอีเมลคำสั่งซื้อ"
     ]
   }
 }
