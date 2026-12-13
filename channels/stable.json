@@ -6,33 +6,33 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.3.0",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.3.0/GOODTRACE-plus-mac-arm64-1.3.0.zip",
-      "bytes": 129739661,
-      "sha256": "dee05f1f75da1010d2f63f9cce9fa1d7fd074a7e4c2b641e43b0fac5ccf27bb7",
+      "version": "1.3.1",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.3.1/GOODTRACE-plus-mac-arm64-1.3.1.zip",
+      "bytes": 129742693,
+      "sha256": "72a9ef91ba553762db42d12fe076c4d54115db0dd14377494cac8a147ba97db4",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-13T09:10:24.130Z",
-      "signature": "lRTIXBs2WSrQcsej02VWU8SBndFP/sifp6KXvmZl4S7JIDK19ZYSRCz/oa5o7/1eefurkkvmNlgRDHJg0SnACA=="
+      "publishedAt": "2026-12-13T10:25:45.260Z",
+      "signature": "MZT8VuUKwCevYb3lU8MlfOtNR8uuegPonyhfUPEsfP1B9hQGJcNEsluH5jLE4FG5DI5c0N4R6j/EAJudxGQXAw=="
     },
     "win-x64": {
-      "version": "1.3.0",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.3.0/GOODTRACE-plus-win-x64-1.3.0.zip",
-      "bytes": 146226262,
-      "sha256": "58f94f98da58f220db7dc9629dce629429a8018acf62c96bf923650d14cea8d6",
+      "version": "1.3.1",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.3.1/GOODTRACE-plus-win-x64-1.3.1.zip",
+      "bytes": 146229292,
+      "sha256": "3f8568fdcffbe939d91d875f9f817a6acd6bb39ef5369618407546e53afeaeb6",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-13T09:10:24.130Z",
-      "signature": "YjcvlmiZmLNzPiStjjQCOo5yifmME1DHQdciuedTf19VNluJ/GbqWkAWHIA4cPOS4iw88RDGQoIeW7VCwJIRAg=="
+      "publishedAt": "2026-12-13T10:25:45.260Z",
+      "signature": "pW+XbyKU8JADyll3XhhMZVnobddJxwLS5g+pFx9bGZEF7s0NTuP/DbOqOiPTA2Jv/e0+JN4tBcnFws+OdW8EBg=="
     }
   },
   "notes": {
-    "1.3.0": [
-      "Face PSP ให้ข้อความและกราฟิกหันตามใบหน้าที่ Track ด้วย Ellipse Mask",
-      "วัดกรอบข้อความอัตโนมัติจากเฟรมที่เลือก ไม่ต้องใช้ SET AREA กับคลิป Text",
-      "ลดการสั่นขณะอยู่นิ่งและปรับการตอบสนองเมื่อหันหน้าเร็ว ทั้งใน Track และ Stabilize"
+    "1.3.1": [
+      "จัด Text และ Compact ที่สร้างใหม่เป็นคู่ใน Bin Goodtrack / Face PSP",
+      "Track ซ้ำบน Compact เดิมได้ พร้อมขอยืนยันก่อนแทนที่คีย์ Corner Pin ที่เปลี่ยนไป",
+      "ปรับการเก็บกวาดไฟล์ชั่วคราวเมื่อระบบล็อกไฟล์"
     ]
   }
 }
