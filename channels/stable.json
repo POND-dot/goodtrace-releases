@@ -17,22 +17,18 @@
       "signature": "QIq21Cjv2eWIYV/SoGDti6xxmtTqC3ha2j2m8bA6eEjawrns1eUrLTPqEJKZFoSIy7ypUw/kCQh5JcwTFbRjCA=="
     },
     "win-x64": {
-      "version": "1.4.1",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.1/GOODTRACE-plus-win-x64-1.4.1.zip",
-      "bytes": 146268386,
-      "sha256": "ebba480847a2f4acef9dab2f681ee9f34959ce98747c7da09b5e4a84841d609a",
+      "version": "1.4.8",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.8-win-x64/GOODTRACE-plus-win-x64-1.4.8.zip",
+      "bytes": 146288997,
+      "sha256": "03f646a3e0fa1fd1ee66f0558d84325645c942177e57b1f87f6460c0cc9eefe2",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-13T13:37:34.542Z",
-      "signature": "4CP8A7S9CP5+9xbm+AvdX7fFHmY9nhC1vVvgcHGMYZMQDTne61NnHeBswHFMMSSohyArmfNdC5JGpjY6i6WaAQ=="
+      "publishedAt": "2026-12-15T15:35:57.207Z",
+      "signature": "/qTwArilrYE9zVv2E7uWsxYGssIq/rHCTSHHFkHc+oC3Ysew3nDZFw6OeXPrEGOC1k4bp5c3njw1RTQB3gXBDg=="
     }
   },
   "notes": {
-    "1.4.1": [
-      "เปิด Tutorial สอนใช้เบื้องต้นได้จากหน้าอัปเดต",
-      "เพิ่มปุ่มดูคลิปฟีเจอร์ Face PSP ของ v1.3.1 และปรับชื่อบนพาเนลเป็น Goodtrack"
-    ],
     "1.4.8": [
       "Face PSP ปรับมุมข้อความตอนก้มและหันข้าง ปรับการวัดกรอบและเลือกคีย์เฟรม",
       "ลดขั้นตอนสร้าง Compact และเขียนคีย์ Corner Pin พร้อมปรับการอ่าน Mask"
