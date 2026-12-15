@@ -6,15 +6,15 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.4.1",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.1/GOODTRACE-plus-mac-arm64-1.4.1.zip",
-      "bytes": 129781787,
-      "sha256": "c52e8bf62c088d0ad0dc4277e21bc9de9a3d611d11a752f834a88b9be51cd746",
+      "version": "1.4.8",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.8-mac-arm64/GOODTRACE-plus-mac-arm64-1.4.8.zip",
+      "bytes": 129802398,
+      "sha256": "3396fa4e17fa89b8858af1d1b3991c58ba669384a65c601e02b740f0e4f833c4",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-13T13:37:34.542Z",
-      "signature": "7bFUl4pXqNFmwzeAnryvzyQ+O2BgrgEcV9PAdtOQwliNxbUXzR0t9x/t6dtWxQHYUxNk5FZCKA/y5kZBVWEGDw=="
+      "publishedAt": "2026-12-15T15:35:57.207Z",
+      "signature": "QIq21Cjv2eWIYV/SoGDti6xxmtTqC3ha2j2m8bA6eEjawrns1eUrLTPqEJKZFoSIy7ypUw/kCQh5JcwTFbRjCA=="
     },
     "win-x64": {
       "version": "1.4.1",
@@ -32,6 +32,10 @@
     "1.4.1": [
       "เปิด Tutorial สอนใช้เบื้องต้นได้จากหน้าอัปเดต",
       "เพิ่มปุ่มดูคลิปฟีเจอร์ Face PSP ของ v1.3.1 และปรับชื่อบนพาเนลเป็น Goodtrack"
+    ],
+    "1.4.8": [
+      "Face PSP ปรับมุมข้อความตอนก้มและหันข้าง ปรับการวัดกรอบและเลือกคีย์เฟรม",
+      "ลดขั้นตอนสร้าง Compact และเขียนคีย์ Corner Pin พร้อมปรับการอ่าน Mask"
     ]
   }
 }
