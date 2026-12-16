@@ -6,33 +6,32 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.4.10",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.10/GOODTRACE-plus-mac-arm64-1.4.10.zip",
-      "bytes": 129873955,
-      "sha256": "4c511b646e98fda24c8b5936a901c65c7733e184c6cd28857fbcab509650cd3a",
+      "version": "1.4.11",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.11/GOODTRACE-plus-mac-arm64-1.4.11.zip",
+      "bytes": 129874832,
+      "sha256": "541e0a5a0a286c9cabf1735904c290d7ffac603da8fd909fd49844d6d56df408",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-16T11:52:53.106Z",
-      "signature": "OSokZVhNALm/73c6m3xRQXxwB0SJtiVjD1NYndr6TAPbEag2fv1Joq+oqzPAavvcuhxdGHoNmmR8tXaNI9nQCw=="
+      "publishedAt": "2026-12-16T14:13:22.374Z",
+      "signature": "aTMoVMAH+TdHaQjYTvIO3C01gjDwF6QtHBgAl9gNl0VgenxHKaH35kGtioyGIqeo/mtNVmd5JFQSuRtL9rJxCQ=="
     },
     "win-x64": {
-      "version": "1.4.10",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.10/GOODTRACE-plus-win-x64-1.4.10.zip",
-      "bytes": 146299664,
-      "sha256": "b38ca0b8d57223c035ee6e2787c4a278edeae9f09fc210b6fb34da2bdb14e924",
+      "version": "1.4.11",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.11/GOODTRACE-plus-win-x64-1.4.11.zip",
+      "bytes": 146300545,
+      "sha256": "0bd03f58e9d6358bb1a2926b4d6a51c7a48e1dcf3e10845a0fdd908f12a3e019",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-16T11:52:53.106Z",
-      "signature": "WaB289NDraDr3uPytPBtUAAcMCHfeDlZ0H2xKXHMut40niUAHRTYNRSkVaHMeChmMLzT6Kgy8Ruh2ebYtyGJDw=="
+      "publishedAt": "2026-12-16T14:13:22.374Z",
+      "signature": "F6U3LowtqWUWt5Ci17JGO8daFBS7xeyh1aJniponQaD0a2GmHsACVt+LPiGpyQvkAqMLfRx6IXpbO0BpiUQKCQ=="
     }
   },
   "notes": {
-    "1.4.10": [
-      "ช่วยให้ Goodtrack กลับเข้าตำแหน่งและขนาดที่บันทึกไว้เมื่อเปิด Premiere Pro 26 หรือ 27 ครั้งถัดไป",
-      "ฝังพาเนลแล้วบันทึก Workspace จากเมนูข้างแท็บ Goodtrack เลือก “เปิด Workspace เมื่อเริ่ม Premiere” เลือกชื่อที่บันทึกไว้ แล้วออกจาก Premiere ตามปกติ",
-      "แก้ปุ่มอัปเดตที่กดแล้วไม่ตอบสนองระหว่างตรวจรุ่น และล้างการแจ้งเตือนรุ่นเก่าหลังติดตั้งเอง"
+    "1.4.11": [
+      "แก้ปัญหาอัปเดตไม่สำเร็จเมื่อระบบอนุญาตให้แก้ไฟล์ใน Goodtrack แต่ไม่อนุญาตให้ย้ายโฟลเดอร์หลัก",
+      "เพิ่มการกู้คืนไฟล์เดิมเมื่อการติดตั้งแบบนี้ถูกขัดจังหวะ หากไฟล์ถูกล็อก ให้บันทึกงานแล้วออกจาก Premiere ตามปกติ"
     ]
   }
 }
