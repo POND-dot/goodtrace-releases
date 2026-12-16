@@ -17,21 +17,26 @@
       "signature": "QIq21Cjv2eWIYV/SoGDti6xxmtTqC3ha2j2m8bA6eEjawrns1eUrLTPqEJKZFoSIy7ypUw/kCQh5JcwTFbRjCA=="
     },
     "win-x64": {
-      "version": "1.4.8",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.8-win-x64/GOODTRACE-plus-win-x64-1.4.8.zip",
-      "bytes": 146288997,
-      "sha256": "03f646a3e0fa1fd1ee66f0558d84325645c942177e57b1f87f6460c0cc9eefe2",
+      "version": "1.4.9",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.9-win-x64/GOODTRACE-plus-win-x64-1.4.9.zip",
+      "bytes": 146292897,
+      "sha256": "5f9b66d830434516de1d6cce1393aabaa9e45ff3ef53d81aab640f44a3a37b3d",
       "keyId": "gt-upd-2026-11",
       "minWindowsBuild": 19041,
       "minPremiere": 24,
-      "publishedAt": "2026-12-15T15:35:57.207Z",
-      "signature": "/qTwArilrYE9zVv2E7uWsxYGssIq/rHCTSHHFkHc+oC3Ysew3nDZFw6OeXPrEGOC1k4bp5c3njw1RTQB3gXBDg=="
+      "publishedAt": "2026-12-16T08:45:47.886Z",
+      "signature": "sMjAq7a1+eVIG0+MxYFsWWRz8nudDJ4+NvDcDhNZS2gQLpybt4inwLKtAHSjxtj+fkzb5EkNcE1ADbzhEyFBBw=="
     }
   },
   "notes": {
     "1.4.8": [
       "Face PSP ปรับมุมข้อความตอนก้มและหันข้าง ปรับการวัดกรอบและเลือกคีย์เฟรม",
       "ลดขั้นตอนสร้าง Compact และเขียนคีย์ Corner Pin พร้อมปรับการอ่าน Mask"
+    ],
+    "1.4.9": [
+      "Windows แก้พาเนลลอยค้างหลังเปิด Premiere โดยเรียก Workspace ที่เลือกไว้เมื่อ Goodtrack โหลดครั้งแรก",
+      "ฝัง Goodtrack แล้วบันทึก Workspace จากนั้นเปิดเมนูข้างแท็บ Goodtrack เลือก “เปิด Workspace เมื่อเริ่ม Premiere” แล้วเลือกชื่อที่บันทึกไว้",
+      "ระหว่างโหลดอาจเห็นหน้าต่างลอยชั่วคราว ระบบจะเรียกทั้ง Workspace กลับมาโดยอัตโนมัติ"
     ]
   }
 }
