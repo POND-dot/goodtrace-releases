@@ -6,15 +6,15 @@
   "paused": false,
   "releases": {
     "mac-arm64": {
-      "version": "1.4.8",
-      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.8-mac-arm64/GOODTRACE-plus-mac-arm64-1.4.8.zip",
-      "bytes": 129802398,
-      "sha256": "3396fa4e17fa89b8858af1d1b3991c58ba669384a65c601e02b740f0e4f833c4",
+      "version": "1.4.9",
+      "url": "https://github.com/POND-dot/goodtrace-releases/releases/download/v1.4.9-mac-arm64/GOODTRACE-plus-mac-arm64-1.4.9.zip",
+      "bytes": 129806325,
+      "sha256": "22d41ba1368730f7a23b246ef25b2b9bb7828c823c8cdb8ffa0e8974026d3abc",
       "keyId": "gt-upd-2026-11",
       "minMacos": "12.0",
       "minPremiere": 24,
-      "publishedAt": "2026-12-15T15:35:57.207Z",
-      "signature": "QIq21Cjv2eWIYV/SoGDti6xxmtTqC3ha2j2m8bA6eEjawrns1eUrLTPqEJKZFoSIy7ypUw/kCQh5JcwTFbRjCA=="
+      "publishedAt": "2026-12-16T09:24:56.747Z",
+      "signature": "Wa+2t1JWanIC7WXowPozlnsdTT4MznonxjKS50wQ8hWC7GNg+BfrYWDYQ2LWlPl+JLtDBC6/AaRuxxh1uBXCBA=="
     },
     "win-x64": {
       "version": "1.4.9",
@@ -29,14 +29,11 @@
     }
   },
   "notes": {
-    "1.4.8": [
-      "Face PSP ปรับมุมข้อความตอนก้มและหันข้าง ปรับการวัดกรอบและเลือกคีย์เฟรม",
-      "ลดขั้นตอนสร้าง Compact และเขียนคีย์ Corner Pin พร้อมปรับการอ่าน Mask"
-    ],
     "1.4.9": [
       "Windows แก้พาเนลลอยค้างหลังเปิด Premiere โดยเรียก Workspace ที่เลือกไว้เมื่อ Goodtrack โหลดครั้งแรก",
       "ฝัง Goodtrack แล้วบันทึก Workspace จากนั้นเปิดเมนูข้างแท็บ Goodtrack เลือก “เปิด Workspace เมื่อเริ่ม Premiere” แล้วเลือกชื่อที่บันทึกไว้",
-      "ระหว่างโหลดอาจเห็นหน้าต่างลอยชั่วคราว ระบบจะเรียกทั้ง Workspace กลับมาโดยอัตโนมัติ"
+      "ระหว่างโหลดอาจเห็นหน้าต่างลอยชั่วคราว ระบบจะเรียกทั้ง Workspace กลับมาโดยอัตโนมัติ",
+      "Mac แก้พาเนลลอยค้างหลังเปิด Premiere โดยเรียก Workspace ที่เลือกไว้เมื่อ Goodtrack โหลดครั้งแรก"
     ]
   }
 }
